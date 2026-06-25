@@ -22,7 +22,7 @@ A **Manifest V3** Chrome extension that adds developer productivity overlays to 
 
 1. **Clone this repo**
    ```bash
-   git clone https://github.com/angelobendrot/xano-power-tools.git
+   git clone https://github.com/razed-coding/xano-power-tools.git
    cd xano-power-tools
    ```
 
