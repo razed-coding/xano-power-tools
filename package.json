@@ -1,0 +1,12 @@
+{
+  "name": "xano-power-tools",
+  "version": "2.0.0",
+  "private": false,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "watch": "node scripts/build.mjs --watch"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
